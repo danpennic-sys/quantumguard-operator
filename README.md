@@ -32,7 +32,8 @@ This repository is the **paid Operator Pack** — access is granted after purcha
 3. Place `LICENSE.json` next to the binary (see `docs/LICENSE-FORMAT.md`).
 
 **Pricing (current)**  
-- Operator Pack (single site): $490 one-time or $1,490 / year  
+- Operator $49 / Command $149 / Agency $399 / Foundry $790, pay once  
+- Commercial pricing is a separate deal  
 - Air-gap / site license: contact for quote  
 - Compaction / lineage module: separate tier
 

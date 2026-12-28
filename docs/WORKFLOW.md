@@ -16,7 +16,7 @@ Contact: danpennic@gmail.com  (or Stripe Checkout link)
 Collect: email, org name, GitHub username, site vs seats
         │
         ▼
-Payment (Stripe one-time $490 or annual $1,490)
+Payment (Stripe pay-once ladder: Operator $49 / Command $149 / Agency $399 / Foundry $790)
 ```
 
 **Rules**
@@ -123,7 +123,7 @@ Same verdict as public `go run ./cmd/qg` — Operator Pack does not change the c
 | Unexpected FAIL | Ask for vector (redacted), platform, binary version/commit |
 | Want PQC | State honestly: reserved track, not shipped; stay on v1 |
 | Seat / site expansion | Issue new LICENSE.json; update log |
-| Annual renewal | Stripe invoice → extend expires → re-issue LICENSE.json |
+| Commercial renewal, if a separate commercial deal has one | Stripe invoice → extend expires → re-issue LICENSE.json |
 
 Private issues on this repo are fine for licensees.
 
